@@ -1,0 +1,167 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --background: #080808;
+  --foreground: #f2ecdc;
+  --gold: #d7ad45;
+  --gold-light: #f2d879;
+  --surface: #121210;
+  --line: #453719;
+  --muted: #b7ad98;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-gold: var(--gold);
+  --color-gold-light: var(--gold-light);
+  --color-surface: var(--surface);
+  --color-line: var(--line);
+  --color-muted: var(--muted);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 72% -18%, rgb(215 173 69 / 8%), transparent 42rem),
+    var(--background);
+  background-attachment: fixed;
+  color: var(--foreground);
+  font-family: "Avenir Next", Avenir, "Segoe UI", sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+::selection {
+  background: var(--gold);
+  color: #080808;
+}
+
+a {
+  text-underline-offset: 4px;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--gold-light);
+  outline-offset: 3px;
+}
+
+.eden-kicker {
+  color: #d7ad45;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.eden-panel {
+  border: 1px solid rgb(215 173 69 / 20%);
+  background: linear-gradient(145deg, rgb(24 22 17 / 96%), rgb(13 13 11 / 98%));
+  box-shadow:
+    0 24px 80px rgb(0 0 0 / 30%),
+    inset 0 1px 0 rgb(255 255 255 / 3%);
+}
+
+.eden-input {
+  display: block;
+  width: 100%;
+  min-height: 2.9rem;
+  border: 1px solid rgb(215 173 69 / 22%);
+  border-radius: 0.75rem;
+  background: rgb(5 5 5 / 62%);
+  padding: 0.7rem 0.9rem;
+  color: #f2ecdc;
+  outline: none;
+  transition:
+    border-color 160ms ease,
+    box-shadow 160ms ease,
+    background-color 160ms ease;
+}
+
+.eden-input::placeholder {
+  color: #817863;
+}
+
+.eden-input:focus {
+  border-color: #d7ad45;
+  background: rgb(5 5 5 / 82%);
+  box-shadow: 0 0 0 3px rgb(215 173 69 / 13%);
+}
+
+.eden-primary-button,
+.eden-secondary-button {
+  display: inline-flex;
+  min-height: 2.9rem;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  text-decoration: none;
+  transition:
+    transform 160ms ease,
+    border-color 160ms ease,
+    background-color 160ms ease,
+    color 160ms ease;
+}
+
+.eden-primary-button {
+  border: 1px solid #e1bd62;
+  background: linear-gradient(135deg, #f1d27b, #c99d36);
+  color: #100d06;
+  box-shadow: 0 8px 28px rgb(215 173 69 / 16%);
+}
+
+.eden-primary-button:hover {
+  transform: translateY(-1px);
+  background: linear-gradient(135deg, #f8e3a0, #dfb94f);
+}
+
+.eden-primary-button:disabled {
+  cursor: wait;
+  opacity: 0.6;
+  transform: none;
+}
+
+.eden-header-login {
+  display: none;
+}
+
+@media (min-width: 40rem) {
+  .eden-header-login {
+    display: inline-flex;
+  }
+}
+
+.eden-secondary-button {
+  border: 1px solid rgb(215 173 69 / 25%);
+  background: rgb(255 255 255 / 2%);
+  color: #e8dfcb;
+}
+
+.eden-secondary-button:hover {
+  border-color: rgb(215 173 69 / 65%);
+  background: rgb(215 173 69 / 7%);
+  color: #f2d879;
+}
+
+.eden-auth-page {
+  background:
+    radial-gradient(ellipse at 12% 18%, rgb(215 173 69 / 10%), transparent 34rem),
+    radial-gradient(ellipse at 90% 86%, rgb(133 84 21 / 10%), transparent 32rem),
+    #080808;
+}

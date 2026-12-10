@@ -1,0 +1,33 @@
+{
+  "name": "eden",
+  "version": "1.0.0",
+  "description": "Sistema de gestion para clubs",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --mac"
+  },
+  "devDependencies": {
+    "electron": "^39.2.7",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "com.eden.app",
+    "productName": "EDEN",
+    "mac": {
+      "icon": "eden-icon-1024.png",
+      "category": "public.app-category.business",
+      "target": [
+        "dmg",
+        "dir"
+      ]
+    },
+    "files": [
+      "**/*",
+      "!node_modules/.cache"
+    ]
+  },
+  "allowScripts": {
+    "electron@39.8.10": true
+  }
+}
